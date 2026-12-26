@@ -53,13 +53,19 @@ A newer focus: Kotlin Multiplatform apps (SaaS) and libraries for personal healt
 Building full websites in Kotlin with [Kobweb](https://github.com/varabyte/kobweb), increasingly with [Claude Code](https://claude.com/claude-code) as a pair programmer:
 
 - **KMP Wizard**: a Kotlin Multiplatform project wizard
-- **SRAMS**: website for a Shelton Rock and Mineral Society
-- [**playgames4.fun**](https://github.com/corbettcode/playgames4fun): a growing collection of browser games, now 12 including Klondike solitaire, Sudoku, Minesweeper, Reversi, and Nine Men's Morris, with history and how-to-play guides
-- **All About Rocks**: an educational site about rocks and minerals
 - **corbettcode.com**: my own site, exported as a fully static Kobweb site
+- [**playgames4.fun**](https://github.com/corbettcode/playgames4fun): a growing collection of browser games, now 12 including Klondike solitaire, Sudoku, Minesweeper, Reversi, and Nine Men's Morris, with history and how-to-play guides
+- new game development - **10x10x10**
+- new game development - **Mindweaver**
+- new game development - **Tether & Shift**
+- **SRAMS**: website for a Shelton Rock and Mineral Society
+- **All About Rocks**: an educational site about rocks and minerals
 
 ### Reusable libraries and architecture
 - A shared Kotlin Multiplatform library of commonly used components
+- A library that implements chapters from David C. Hay's book, "Enterprise Model Patterns"
+- KMP application for a service marketplace
+- KMP application for fleet maintenance using enterprise model patterns
 - An email verification library, being prepared for publishing to Maven Central
 - Enterprise model patterns, CQRS, and an Entity-Attribute-Value (EAV) implementation in Kotlin
 - Functional-style Kotlin with [Arrow](https://arrow-kt.io/)
