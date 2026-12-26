@@ -41,6 +41,8 @@ Cross-platform apps with Compose Multiplatform for Android, iOS, and desktop, sh
 - **Yet Another Garage Sale Finder App**: finding local garage sales
 - **Yet Another E-commerce App**: a Compose Multiplatform storefront
 - **Yet Another KMP Society App**: membership and society management
+- **Yet Another Booking App**: service marketplace
+- KMP application for fleet maintenance using enterprise model patterns
 
 ### Health and medical data
 A newer focus: Kotlin Multiplatform apps (SaaS) and libraries for personal health records:
@@ -64,8 +66,6 @@ Building full websites in Kotlin with [Kobweb](https://github.com/varabyte/kobwe
 ### Reusable libraries and architecture
 - A shared Kotlin Multiplatform library of commonly used components
 - A library that implements chapters from David C. Hay's book, "Enterprise Model Patterns"
-- KMP application for a service marketplace
-- KMP application for fleet maintenance using enterprise model patterns
 - An email verification library, being prepared for publishing to Maven Central
 - Enterprise model patterns, CQRS, and an Entity-Attribute-Value (EAV) implementation in Kotlin
 - Functional-style Kotlin with [Arrow](https://arrow-kt.io/)
